@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oshi Lab">
 <meta property="og:title" content="Privacy Policy — CallScribe AI">
-<meta property="og:description" content="CallScribe AI privacy policy — an on-device app that collects no data; recordings and transcripts never leave your iPhone.">
+<meta property="og:description" content="CallScribe AI privacy policy — an on-device app for iPhone and Android; recordings and transcripts never leave your device.">
 <meta property="og:url" content="https://lastoneparis.github.io/callscribe/privacy.html">
 <meta property="og:image" content="https://lastoneparis.github.io/callscribe/share.png">
 <meta property="og:image:secure_url" content="https://lastoneparis.github.io/callscribe/share.png">
@@ -18,10 +18,10 @@
 <meta property="og:image:alt" content="Privacy Policy — CallScribe AI">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy — CallScribe AI">
-<meta name="twitter:description" content="CallScribe AI privacy policy — an on-device app that collects no data; recordings and transcripts never leave your iPhone.">
+<meta name="twitter:description" content="CallScribe AI privacy policy — an on-device app for iPhone and Android; recordings and transcripts never leave your device.">
 <meta name="twitter:image" content="https://lastoneparis.github.io/callscribe/share.png">
 
-  <meta name="description" content="CallScribe AI privacy policy. CallScribe is an on-device app that collects no data — recordings and transcripts never leave your iPhone." />
+  <meta name="description" content="CallScribe AI privacy policy. CallScribe is an on-device app for iPhone and Android — recordings and transcripts never leave your device." />
   <meta name="theme-color" content="#0b0e16" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -49,15 +49,18 @@
       <article class="doc">
         <span class="eyebrow">Privacy</span>
         <h1>Privacy Policy</h1>
-        <p class="eff-date">Effective date: June 14, 2026</p>
+        <p class="eff-date">Last updated: September 28, 2026</p>
 
         <h2>Overview</h2>
         <p>
-          CallScribe AI ("CallScribe", "we", "us") is built to be private by design. The app runs
-          <strong>100% on your iPhone</strong>: recording, transcription, and AI summaries are all
-          processed on the device. Your recordings and transcripts <strong>never leave your device</strong>.
+          CallScribe AI ("CallScribe", "we", "us") is built to be private by design. It is available for
+          iPhone (App Store) and Android (Google Play). On both, recording, transcription, and AI summaries
+          are processed <strong>on your device</strong>. Your recordings and transcripts <strong>never leave your device</strong>.
           We do not operate servers that receive your content, we do not require an account, and
-          <strong>we do not collect your personal data</strong>. This policy explains what that means in plain language.
+          <strong>we do not collect your personal data</strong>. The sections below describe the iPhone app;
+          the Android app differs in a few places (Google Play billing and a Google ML Kit component that
+          sends Google limited diagnostics), explained in <a href="#android">CallScribe for Android</a>.
+          This policy explains what that means in plain language.
         </p>
 
         <h2>Information We Collect</h2>
@@ -111,19 +114,61 @@
           <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
         </p>
 
+
+        <h2 id="android">CallScribe for Android</h2>
+        <p>
+          The Android app follows the same principle — your content stays on your device — but it uses
+          Android and Google Play components instead of Apple's. Where this section differs from the sections
+          above, this section applies to the Android app.
+        </p>
+        <ul>
+          <li><strong>Storage and backup.</strong> Recordings, transcripts, summaries and translations are
+            stored only in the app's private storage on your device. They are <strong>excluded from Android cloud
+            backup and from device-to-device transfer</strong>, so uninstalling the app or clearing its storage
+            deletes them.</li>
+          <li><strong>Microphone.</strong> CallScribe records from the microphone only after you tap Record.
+            While a recording runs, Android shows a persistent notification with the elapsed time and a Stop &amp; Save
+            button. The Android app does not record phone calls and does not access your call log, contacts or SMS.</li>
+          <li><strong>Transcription.</strong> Speech is converted to text with your device's
+            <strong>on-device</strong> speech recognition. If the language pack is missing, the app offers
+            Android's own download; it never falls back to a cloud recognizer.</li>
+          <li><strong>Summaries and questions.</strong> Generated on the device with Gemini Nano through
+            Google AICore (where your phone supports it) or with CallScribe's built-in offline engine.
+            Your audio and text are not sent to us or to a cloud AI service.</li>
+          <li><strong>Translation.</strong> Summaries are translated with Android's on-device translation
+            service, where your device provides one.</li>
+          <li><strong>Calendar (optional).</strong> If you allow calendar access, CallScribe reads the title of
+            your current event on the device to name a recording. It is never transmitted.</li>
+          <li><strong>Google ML Kit diagnostics.</strong> The on-device AI uses Google ML Kit, which sends Google
+            limited diagnostic and usage information — such as device model and OS version, app package and
+            version, a per-installation identifier, performance metrics, API configuration and the configured
+            language — to maintain and improve ML Kit. It does not include your audio, transcripts or summaries.
+            See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">Google's ML Kit data disclosure</a>.
+            Because of this component, the "no analytics SDKs" statement above applies to the iPhone app only.</li>
+          <li><strong>Purchases.</strong> CallScribe Pro subscriptions and the Lifetime purchase are processed by
+            <strong>Google Play</strong>. We never see your payment details; Google Play tells the app only
+            whether you own Pro. Google's handling is governed by the
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+            Manage or cancel subscriptions in Google Play → Payments &amp; subscriptions. Ratings prompts use the
+            Google Play In-App Review API.</li>
+          <li><strong>Exports.</strong> Files and text you share go only to the app you choose in the Android share sheet.</li>
+          <li><strong>No ads, no tracking.</strong> The Android app contains no ads, does not use the advertising
+            ID, and has no account or server of ours.</li>
+        </ul>
+
         <h2>Data Retention &amp; Deletion</h2>
         <p>
           Because your content lives on your device, <strong>you control retention</strong>. Recordings and
-          transcripts remain on your iPhone until you delete them. You can delete an individual recording
+          transcripts remain on your device until you delete them. You can delete an individual recording
           inside the app at any time, or remove everything by uninstalling CallScribe. If your recordings are
-          part of an iCloud backup, manage them through your iCloud settings.
+          part of an iCloud backup, manage them through your iCloud settings. On Android they are never included in a backup.
         </p>
 
         <h2>Children's Privacy</h2>
         <p>
           CallScribe is not directed to children under 13 (or the minimum age required in your jurisdiction),
           and we do not knowingly collect personal information from children. Since the app collects no
-          personal data from any user, no such information is gathered.
+          personal data from any user, no such information is gathered by us.
         </p>
 
         <h2>Your Rights</h2>
@@ -144,7 +189,7 @@
         <h2>Contact</h2>
         <p>
           Questions about this Privacy Policy? Email us at
-          <a href="mailto:support@callscribe.app">support@callscribe.app</a>.
+          <a href="mailto:support@oshi-messenger.com">support@oshi-messenger.com</a>.
         </p>
       </article>
     </div>
@@ -177,7 +222,7 @@
           </div>
           <div class="footer-col">
             <h4>Contact</h4>
-            <a href="mailto:support@callscribe.app">support@callscribe.app</a>
+            <a href="mailto:support@oshi-messenger.com">support@oshi-messenger.com</a>
           </div>
         </div>
       </div>
